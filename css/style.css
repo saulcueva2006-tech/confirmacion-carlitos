@@ -1,0 +1,14 @@
+
+body{margin:0;font-family:Poppins,sans-serif;background:#f8f5ef;color:#333;text-align:center}
+.cover{position:fixed;inset:0;background:linear-gradient(135deg,#f8f5ef,#e8d7a7);display:flex;align-items:center;justify-content:center;z-index:9999}
+.envelope{padding:40px}
+.envelope button,.btn,#musicBtn{background:#d4af37;color:white;border:none;padding:12px 20px;border-radius:30px;cursor:pointer;text-decoration:none}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(rgba(255,255,255,.8),rgba(255,255,255,.8))}
+.main-photo{width:280px;height:280px;object-fit:cover;border-radius:50%;border:6px solid #d4af37}
+section{padding:60px 20px}
+.gallery{display:flex;gap:15px;justify-content:center;flex-wrap:wrap}
+.gallery img{width:250px;border-radius:15px}
+#countdown{font-size:2rem;font-weight:bold}
+.buttons{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+footer{padding:40px;background:#d4af37;color:white}
+#musicBtn{position:fixed;top:20px;right:20px}
